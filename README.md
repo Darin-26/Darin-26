@@ -8,18 +8,11 @@
 
 **Building things, breaking things, and learning along the way.**
 
-\<a href="[https://github.com/Darin-26](https://github.com/Darin-26)">
-&#x20; \<img src="[https://img.shields.io/badge/GitHub-Darin--26-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Darin--26-181717?style=for-the-badge\&logo=github\&logoColor=white)" />
-\</a>
-\<a href="[https://www.linkedin.com/](www.linkedin.com/in/darin-divecha-8ab355386)" >
-&#x20; \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />
-\</a>
+\<a href="[https://github.com/Darin-26](https://github.com/Darin-26)">   \<img src="[https://img.shields.io/badge/GitHub-Darin--26-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Darin--26-181717?style=for-the-badge\&logo=github\&logoColor=white)" /> \</a> \<a href="[https://www.linkedin.com/in/darin-divecha-8ab355386/](https://www.linkedin.com/in/darin-divecha-8ab355386/)">   \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" /> \</a>
 
 \</div>
 
 ---
-
-\<!-- ================= ABOUT ================= -->
 
 ## 👨‍💻 About Me
 
@@ -38,29 +31,27 @@ I enjoy taking concepts beyond just theory and trying to implement them through 
 
 ---
 
-\<!-- ================= TECH STACK ================= -->
-
 ## 🛠️ Tech Stack
 
 **Languages**
 
 \<p>
-\<img src="[https://skillicons.dev/icons?i=python,c,cpp,js,html,css&theme=dark](https://skillicons.dev/icons?i=python,c,cpp,js,html,css\&theme=dark)" />
+&#x20; \<img src="[https://skillicons.dev/icons?i=python,c,cpp,js,html,css&theme=dark](https://skillicons.dev/icons?i=python,c,cpp,js,html,css\&theme=dark)" />
 \</p>
 
 **Tools & Technologies**
 
-\<p> \<img src="[https://skillicons.dev/icons?i=git,github,vscode,docker,jenkins,kubernetes,mysql,linux&theme=dark](https://skillicons.dev/icons?i=git,github,vscode,docker,jenkins,kubernetes,mysql,linux\&theme=dark)" /> \</p>
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,vscode,docker,jenkins,kubernetes,mysql,linux&theme=dark](https://skillicons.dev/icons?i=git,github,vscode,docker,jenkins,kubernetes,mysql,linux\&theme=dark)" />
+\</p>
 
 **Currently Exploring**
 
 \<p>
-\<img src="[https://skillicons.dev/icons?i=tensorflow,pytorch,nodejs,react&theme=dark](https://skillicons.dev/icons?i=tensorflow,pytorch,nodejs,react\&theme=dark)" />
+&#x20; \<img src="[https://skillicons.dev/icons?i=tensorflow,pytorch,nodejs,react&theme=dark](https://skillicons.dev/icons?i=tensorflow,pytorch,nodejs,react\&theme=dark)" />
 \</p>
 
 ---
-
-\<!-- ================= PROJECTS ================= -->
 
 ## 🚀 Featured Projects
 
@@ -96,7 +87,7 @@ My Python learning repository, documenting my progress and experiments while lea
 
 ### ☁️ December HackerRank Orchestrate
 
-A December 2026 project focused on coding and problem solving through HackerRank.
+My December 2026 HackerRank project, focused on coding, problem solving and experimentation.
 
 **Tech:** Python
 
@@ -107,7 +98,7 @@ A December 2026 project focused on coding and problem solving through HackerRank
 
 ### 🌐 WebDev
 
-My web development journey, from learning the basics of HTML and CSS to exploring full-stack development.
+My web development journey, starting with the fundamentals of HTML and CSS and progressing towards full-stack development.
 
 **Tech:** HTML, CSS, JavaScript
 
@@ -119,8 +110,6 @@ My web development journey, from learning the basics of HTML and CSS to explorin
 
 ---
 
-\<!-- ================= GITHUB STATS ================= -->
-
 ## 📊 GitHub Stats
 
 \<div align="center">
@@ -129,7 +118,7 @@ My web development journey, from learning the basics of HTML and CSS to explorin
 
 \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Darin-26&layout=compact&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=A78BFA&text_color=C9D1D9](https://github-readme-stats.vercel.app/api/top-langs/?username=Darin-26\&layout=compact\&theme=github_dark\&hide_border=true\&bg_color=0D1117\&title_color=A78BFA\&text_color=C9D1D9)" />
 
-\<br/>
+\<br/>\<br/>
 
 \<img width="70%" src="[https://streak-stats.demolab.com?user=Darin-26&theme=github-dark-blue&hide_border=true&background=0D1117&ring=A78BFA&fire=818CF8&currStreakLabel=A78BFA](https://streak-stats.demolab.com?user=Darin-26\&theme=github-dark-blue\&hide_border=true\&background=0D1117\&ring=A78BFA\&fire=818CF8\&currStreakLabel=A78BFA)" />
 
@@ -137,18 +126,16 @@ My web development journey, from learning the basics of HTML and CSS to explorin
 
 ---
 
-\<!-- ================= CONNECT ================= -->
-
 ## 🌐 Connect With Me
 
 \<div align="center">
 
 \<a href="[https://github.com/Darin-26](https://github.com/Darin-26)">
-\<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />
+&#x20; \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />
 \</a>
 
-\<a href="[https://www.linkedin.com/](https://www.linkedin.com/)">
-\<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />
+\<a href="[https://www.linkedin.com/in/darin-divecha-8ab355386/](https://www.linkedin.com/in/darin-divecha-8ab355386/)">
+&#x20; \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />
 \</a>
 
 \</div>
