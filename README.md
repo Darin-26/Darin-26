@@ -72,8 +72,4 @@ A few things I've been working on. Click a card to view the repository.
 
 </div>
 
-<img width="440" height="300" alt="webdev" src="https://github.com/user-attachments/assets/e05c3a4d-9269-4a3a-94ab-2ea611c0f86b" />
-<img width="440" height="300" alt="simon" src="https://github.com/user-attachments/assets/8e83441d-f54e-4f3f-8e47-5de5821297ab" />
-<img width="440" height="300" alt="python" src="https://github.com/user-attachments/assets/49f17ffa-0be3-49ee-8d29-b9070b926446" />
-<img width="440" height="300" alt="hackerrank" src="https://github.com/user-attachments/assets/42852f1e-6859-4e86-973e-93cafe052d78" />
-<img width="900" height="250" alt="banner" src="https://github.com/user-attachments/assets/a8cafb9f-ea96-4e44-b306-38962fc4431e" />
+
