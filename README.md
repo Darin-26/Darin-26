@@ -30,10 +30,13 @@ A few things I've been working on. Click a card to view the repository.
 
 <p align="center">
 <a href="https://github.com/Darin-26/simon-cicd"><img src="assets/simon.svg" width="49%" alt="Simon CI/CD: a color sequence memory game from my Web Development course, extended with an automated CI/CD pipeline. JavaScript, Docker, Jenkins, Kubernetes." /></a>
-<a href="https://github.com/Darin-26/python-journey"><img src="assets/python.svg" width="49%" alt="Python Journey: my Python learning repository, documenting progress and experiments." /></a>
-<a href="https://github.com/Darin-26/December-HackerRank-Orchestrate"><img src="assets/hackerrank.svg" width="49%" alt="December HackerRank Orchestrate: my December 2026 HackerRank project on coding, problem solving and experimentation. Python." /></a>
-<a href="https://github.com/Darin-26/webdev"><img src="assets/webdev.svg" width="49%" alt="WebDev: my web development journey from HTML and CSS towards full-stack. HTML, CSS, JavaScript." /></a>
+  <a href="https://github.com/Darin-26/BAPPS"><img src="assets/bapps.svg" width="49%" alt="BAPPS: biometric e-gate with document verification, live face matching and automated passenger clearance." /></a>
 </p>
+<a href="https://github.com/Darin-26/python-journey"><img src="assets/python.svg" width="49%" alt="Python Journey: my Python learning repository, documenting progress and experiments." /></a>
+<a href="https://github.com/Darin-26/webdev"><img src="assets/webdev.svg" width="49%" alt="WebDev: my web development journey from HTML and CSS towards full-stack. HTML, CSS, JavaScript." /></a>
+<a href="https://github.com/Darin-26/December-HackerRank-Orchestrate"><img src="assets/hackerrank.svg" width="49%" alt="December HackerRank Orchestrate: my December 2026 HackerRank project on coding, problem solving and experimentation. Python." /></a>
+
+  
 
 ## 🛠️ Tech Stack
 
