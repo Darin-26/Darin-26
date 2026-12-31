@@ -46,18 +46,24 @@ A few things I've been working on. Click a card to view the repository.
 <tr><td><b>Currently Exploring</b></td><td><img src="https://skillicons.dev/icons?i=tensorflow,pytorch,nodejs,react&theme=dark" alt="TensorFlow, PyTorch, Node.js, React" /></td></tr>
 </table>
 
+
 ## 📊 GitHub Stats
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Darin-26&show_icons=true&hide_border=true&bg_color=12152B&title_color=A78BFA&icon_color=4FD1C5&text_color=ECEEFA&rank_icon=github" alt="GitHub stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Darin-26&layout=compact&hide_border=true&bg_color=12152B&title_color=A78BFA&text_color=ECEEFA" alt="Top languages" />
+<img height="165" src="https://github-stats-extended.vercel.app/api?username=Darin-26&show_icons=true&hide_border=true&bg_color=12152B&title_color=A78BFA&icon_color=4FD1C5&text_color=ECEEFA&rank_icon=github" alt="GitHub stats" />
+
+<img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Darin-26&layout=compact&hide_border=true&bg_color=12152B&title_color=A78BFA&text_color=ECEEFA" alt="Top languages" />
 
 <br/><br/>
 
 <img width="70%" src="https://streak-stats.demolab.com?user=Darin-26&hide_border=true&background=12152B&ring=A78BFA&fire=F5B84B&currStreakLabel=4FD1C5&sideLabels=ECEEFA&currStreakNum=ECEEFA&sideNums=ECEEFA&dates=A6ABCB" alt="GitHub streak" />
 
 </div>
+
+
+<br/><br/>
+
 
 ## 🌐 Connect With Me
 
